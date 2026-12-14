@@ -1,15 +1,15 @@
 ### Laporan Hasil Perbandingan Pencarian Algoritma (Pencarian Linear & Binary)
 ### Kelompok 4
 |No|Nama|NIM|
-
-|1.|Kayla Muthmainnah (1251170129)
-|2.|Salma Talitha Hidayat (1251170047)
-|3.| Mutiara Rengganis (1251170049)                             
-|4.| Noya Shafana Meshia Ave (1251170115)
-|5.| Safarah Nadia Shifa (1251170045)
+|:--|:--|:--|
+|1.|Kayla Muthmainnah |(1251170129)|
+|2.|Salma Talitha Hidayat |(1251170047)|
+|3.| Mutiara Rengganis |(1251170049)|                             
+|4.| Noya Shafana Meshia Ave |(1251170115)|
+|5.| Safarah Nadia Shifa |(1251170045)|
 
 ###A.Pendahuluan
-Searching merupakan  operasi dasar dalam pemograman,cara sebuah program mencari data menemukan seberapa cepat program yang berjalan.
+Searching merupakan operasi dasar dalam pemograman,cara sebuah program mencari data menemukan seberapa cepat program yang berjalan.
 
 ###B.Tujuan
 Membandingkan waktu eksekusi (ms) dan penggunaan memori terpakai linear search dan Binary Search pada dataset kecil menggunakan bahasa c dan menghitung pengunaan memori.
