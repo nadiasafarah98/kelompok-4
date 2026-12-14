@@ -20,4 +20,4 @@ Pencarian linear memeriksa elemen satu per satu dari awal hingga akhir tanpa sya
 ###D.Metode
 Data : Bilangan terurut 1 sampai N , dengan N = 100,200,300.\
 Target : 30 (indeks ke-29).\
-Pengukuran : setiap pencarian diulang 100.000 kali dan diukur dengan CLOCK(). Program
+Pengukuran : setiap pencarian diulang 100.000 kali dan diukur dengan CLOCK().Program
